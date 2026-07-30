@@ -20,8 +20,10 @@ export const products: Product[] = [
     category: "Outerwear",
     shortDescription: "Brushed wool-blend coat with a storm collar.",
     description:
-      "Cut from a heavyweight wool-blend twill, the Field Overcoat is built for long walks in short daylight. A storm collar and interior wind-guard keep the chill out, while the raglan sleeve gives full range of motion under a knit layer. Fully lined, horn-effect buttons, two welt pockets.",
-    images: img("overcoat,wool,mensfashion", 3),
+      "A brushed wool-blend overcoat with a storm collar and clean, structured lines that layer well over knitwear. Dual flap pockets, a full inner lining, and reinforced shoulders make it a dependable outer layer through the colder months.",
+    images: [
+      "https://frahmjacket.com/cdn/shop/files/Frahm-AW26-Still-LIFESTYLE-WAXEDCLASSICFIELDJACKET-DARKOLIVEGREEN-2.jpg?v=1773062887",
+    ],
     sizes: ["XS", "S", "M", "L", "XL"],
     colors: [
       { name: "Charcoal", hex: "#3a3a38" },
@@ -54,7 +56,9 @@ export const products: Product[] = [
     shortDescription: "Soft-brushed cotton oxford, relaxed collar.",
     description:
       "A brushed cotton oxford with just enough weight to hold a crease without feeling stiff. Relaxed collar roll, single chest pocket, curved hem for wearing untucked.",
-    images: img("oxfordshirt,mensfashion", 3),
+    images: [
+      "https://assets.ajio.com/medias/sys_master/root/20240821/O5YE/66c5fe801d763220fa8c3362/-473Wx593H-469644183-lightblue-MODEL.jpg",
+    ],
     sizes: ["S", "M", "L", "XL"],
     colors: [
       { name: "White", hex: "#f7f5f0" },
@@ -69,7 +73,9 @@ export const products: Product[] = [
     shortDescription: "Tapered chino, garment-dyed for depth of colour.",
     description:
       "Woven from a mid-weight cotton twill and dyed after construction for a slightly faded, lived-in tone that only gets better with age. Tapered leg, gently curved waistband, hidden coin pocket.",
-    images: img("chinos,pants,fashion", 3),
+    images: [
+      "https://upperpark.co/cdn/shop/files/circular-chico-garment-dye-womens-tank-1_0002_5.jpg?v=1755285443&width=3000",
+    ],
     sizes: ["28", "30", "32", "34", "36"],
     colors: [
       { name: "Clay", hex: "#b6402f" },
@@ -85,7 +91,9 @@ export const products: Product[] = [
     shortDescription: "Water-resistant canvas with full-grain leather straps.",
     description:
       "A waxed canvas tote built to take a daily beating. Full-grain leather straps and base rivets, an interior slip pocket for keys and cards, brass hardware that ages into the canvas over time.",
-    images: img("totebag,canvas,leather", 3),
+    images: [
+      "https://dpotli.com/cdn/shop/files/brown-women-tote-bag-waxed-canvas-656633.jpg?v=1725106686&width=2400",
+    ],
     sizes: ["One Size"],
     colors: [
       { name: "Field Green", hex: "#4a5d45" },
@@ -131,7 +139,9 @@ export const products: Product[] = [
     shortDescription: "Airy European linen, open camp collar.",
     description:
       "Woven from lightweight European linen with an open camp collar and a boxy, relaxed fit. Coconut-shell buttons, single patch pocket, breathes easily in warm weather.",
-    images: img("linenshirt,summerfashion", 3),
+    images: [
+      "https://levi.in/cdn/shop/files/004JJ0072_01_Styleshot.jpg?v=1772791428",
+    ],
     sizes: ["S", "M", "L", "XL"],
     colors: [
       { name: "Sand", hex: "#c9a876" },

@@ -14,13 +14,15 @@ export default function Home() {
       <section className="border-y border-ink/10 bg-paper">
         <div className="mx-auto grid max-w-7xl grid-cols-2 gap-6 px-5 py-6 text-center sm:px-8 md:grid-cols-4">
           {[
-            ['Natural Fibres', 'Wool, cotton, linen'],
-            ['Small Batches', 'No overproduction'],
-            ['Made to Last', 'Repair, not replace'],
-            ['Free Returns', '30-day window'],
+            ["Natural Fibres", "Wool, cotton, linen"],
+            ["Small Batches", "No overproduction"],
+            ["Made to Last", "Repair, not replace"],
+            ["Free Returns", "30-day window"],
           ].map(([title, sub]) => (
             <div key={title}>
-              <p className="font-body text-xs uppercase tracking-[0.12em] text-ink">{title}</p>
+              <p className="font-body text-xs uppercase tracking-[0.12em] text-ink">
+                {title}
+              </p>
               <p className="mt-1 font-body text-xs text-stone">{sub}</p>
             </div>
           ))}
@@ -65,7 +67,7 @@ export default function Home() {
         <div className="mx-auto grid max-w-7xl items-center gap-8 px-5 py-16 sm:px-8 md:grid-cols-2 md:py-20">
           <div className="aspect-[4/3] overflow-hidden">
             <img
-              src="https://picsum.photos/seed/orelle-story/900/675"
+              src="https://t4.ftcdn.net/jpg/04/77/91/07/360_F_477910771_V79eDAiLQxW4igi1jRTyt77F4Lz3CanP.jpg"
               alt="Fabric detail from the Orelle workshop"
               className="h-full w-full object-cover"
               loading="lazy"
@@ -79,9 +81,10 @@ export default function Home() {
               Fewer, better pieces.
             </h2>
             <p className="mt-4 max-w-[48ch] font-body text-sm leading-relaxed text-linen/70">
-              We design in small batches, twice a year, using natural fibres sourced from
-              mills we've worked with for over a decade. Everything is built to be worn
-              hard, repaired when it fails, and passed on when it's outgrown.
+              We design in small batches, twice a year, using natural fibres
+              sourced from mills we've worked with for over a decade. Everything
+              is built to be worn hard, repaired when it fails, and passed on
+              when it's outgrown.
             </p>
             <Link
               to="/about"
